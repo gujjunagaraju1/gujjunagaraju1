@@ -14,7 +14,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 # 💫 About Me:
-Name: Gujju Nagaraju<br>Location: Warangal, Telangana, India<br>Experience: 2.5+ years as an SDET<br>Currently working at Tudip Digital, Pune<br>Skilled in UI Automation, API Testing, Framework Development, and Regression Optimization<br>Passionate about automation, backend testing, AI testing, and improving software quality<br>I enjoy transforming repetitive manual tasks into efficient automation solutions that save time and improve software quality.<br><br>
+Name: Gujju Nagaraju<br>Location: Warangal, Telangana, India<br>Experience: 2.6+ years as an SDET<br>Currently working at Tudip Digital, Pune<br>Skilled in UI Automation, API Testing, Framework Development, and Regression Optimization<br>Passionate about automation, backend testing, AI testing, and improving software quality<br>I enjoy transforming repetitive manual tasks into efficient automation solutions that save time and improve software quality.<br><br>
 
 
 ## 🌐 Socials:
